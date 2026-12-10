@@ -4,9 +4,12 @@ import '../money/money.dart';
 
 enum PriceDirection { up, down, unchanged }
 
-/// The latest market state of one stock. Immutable: every tick creates a new
-/// [Quote], so widgets can compare old and new values to decide whether to
-/// rebuild or flash.
+// Holds the latest price and useful details such as:
+// Last traded price
+// Previous price
+// Change from the opening price
+// Session high and low
+// Whether the latest move was up or down
 class Quote extends Equatable {
   const Quote({
     required this.symbol,

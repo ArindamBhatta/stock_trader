@@ -24,6 +24,9 @@ import 'stock.dart';
 /// same price everywhere, including in two watchlists. Prices keep updating
 /// while you move between screens, and a screen you come back to reads the
 /// current snapshot straight away.
+/// 
+/// Acts as the central market state. It ensures every screen shows the same current price, supports individual stock subscriptions, and feeds data to watchlists and charts.
+/// 
 class MarketDataRepository {
   MarketDataRepository(
     this._service, {

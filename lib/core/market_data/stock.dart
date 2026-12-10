@@ -1,8 +1,6 @@
 import 'package:equatable/equatable.dart';
 
-/// A tradable stock. The [symbol] is its identity everywhere in the app
-/// (database rows, price subscriptions, widget keys). List positions are
-/// never used to identify a stock.
+// Defines the 10 available stocks, including symbol, company name, sector, and starting price. It supports stock lists and sector filters.
 class Stock extends Equatable {
   const Stock({
     required this.symbol,

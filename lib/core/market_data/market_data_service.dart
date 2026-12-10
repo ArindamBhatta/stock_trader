@@ -3,7 +3,7 @@ import 'dart:math' as math;
 
 import 'package:equatable/equatable.dart';
 
-/// One simulated trade for one stock.
+// Simulates live market updates by changing stock prices periodically. It creates a continuous stream of simulated trades.
 class PriceTick extends Equatable {
   const PriceTick({required this.symbol, required this.pricePaise});
 
